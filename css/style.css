@@ -1,0 +1,672 @@
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.hero {
+  /* background-color: aqua; */
+  background-color: #fcfeff;
+  overflow: auto;
+  padding: 40px 0;
+}
+
+.container {
+  /* background-color: brown; */
+  overflow: auto;
+  margin: auto;
+  width: 80%;
+}
+
+.hero_content {
+  /* background-color: blue; */
+  float: left;
+  width: 50%;
+}
+
+.hero_image {
+  /* background-color: violet; */
+  float: right;
+  width: 50%;
+  text-align: center;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+.hero_image img {
+  max-width: 100%;
+  border-radius: 20px;
+  width: 70%;
+  margin-top: 47px;
+}
+
+.fix {
+  clear: both;
+}
+
+.hero_content h1 {
+  font-weight: 650;
+  font-size: 70px;
+  line-height: 75px;
+  color: rgb(16, 24, 40);
+}
+
+.hero_content p {
+  font-weight: 410;
+  font-size: 20px;
+  line-height: 33px;
+  color: rgb(74, 85, 101);
+}
+
+.btn1 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+  padding: 15px;
+  background-color: black;
+  color: aliceblue;
+  border-radius: 10px;
+}
+
+.btn2 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+  padding: 15px;
+  color: rgb(74, 85, 101);
+  border-radius: 10px;
+  border-color: gray;
+  margin: 7px;
+}
+
+.container .title h2 {
+  font-weight: 700;
+  color: rgb(16, 24, 40);
+  font-size: 36px;
+  line-height: 40px;
+}
+
+.container .title p {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 400;
+  color: rgb(74, 85, 101);
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.why-choose-us {
+  padding: 60px 0;
+  text-align: center;
+  padding-bottom: 0;
+}
+
+.container2 {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: auto;
+}
+
+.title h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 15px;
+}
+
+.title p {
+  font-size: 18px;
+  color: #4a5565;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.benefit-cards {
+  overflow: auto;
+}
+
+.blue-card,
+.green-card,
+.purple-card {
+  float: left;
+  width: 32%;
+  height: 270px;
+  padding: 40px 30px;
+  border-radius: 16px;
+  margin-right: 2%;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.blue-card {
+  background-color: #dbeafe;
+}
+
+.green-card {
+  background-color: #d1fae5;
+}
+
+.purple-card {
+  background-color: #f3e8ff;
+  margin-right: 0;
+}
+
+.squire,
+.circle,
+.rectangle {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  border-radius: 12px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.squire {
+  background-color: #2563eb;
+}
+
+.circle {
+  background-color: #059669;
+}
+
+.rectangle {
+  background-color: #9810fa;
+}
+
+.inner,
+.inner2,
+.inner3 {
+  width: 24px;
+  height: 24px;
+  background-color: #fff;
+}
+
+.inner {
+  border-radius: 4px;
+}
+
+.inner2 {
+  border-radius: 50%;
+}
+
+.inner3 {
+  border-radius: 2px;
+}
+
+.blue-card h3,
+.green-card h3,
+.purple-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 15px;
+}
+
+.blue-card p,
+.green-card p,
+.purple-card p {
+  font-size: 15px;
+  color: #4a5565;
+  line-height: 1.6;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.more-benefits {
+  padding: 50px 0;
+  background-color: #fff;
+  overflow: auto;
+  margin: 0;
+}
+
+.more-benefits .container2 {
+  width: 100%;
+  margin: 0 auto;
+  overflow: auto;
+}
+
+.more-than-image {
+  float: left;
+  width: 48%;
+}
+
+.more-than-image img {
+  width: 100%;
+  height: 350px;
+  background-color: #ccc;
+  border-radius: 15px;
+  margin-top: 40px;
+}
+
+.more-than-content {
+  float: right;
+  width: 48%;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.more-than-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 35px;
+}
+
+.service-item {
+  margin-bottom: 30px;
+  padding-left: 20px;
+  border-left: 4px solid #000;
+}
+
+.service-item h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 8px;
+}
+
+.service-item p {
+  font-size: 15px;
+  color: #4a5565;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.fix {
+  clear: both;
+}
+
+/* Testimonials Section */
+.testimonials {
+  padding: 80px 0;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.testimonials .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.testimonials h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 15px;
+}
+
+.testimonials .container p {
+  font-size: 18px;
+  color: #4a5565;
+  margin-bottom: 50px;
+}
+
+.testimonial-cards {
+  overflow: auto;
+  margin: 0 -12px;
+}
+
+.testimonial-card-1,
+.testimonial-card-2,
+.testimonial-card-3 {
+  float: left;
+  width: 31%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 0 12px;
+  text-align: left;
+  box-sizing: border-box;
+  border: 1px solid;
+}
+
+.testimonial-card-1 {
+  background-color: rgba(239, 246, 255, 1);
+  border-color: rgba(190, 219, 255, 1);
+}
+
+.testimonial-card-2 {
+  background-color: rgba(236, 253, 245, 1);
+  border-color: rgba(164, 244, 207, 1);
+}
+
+.testimonial-card-3 {
+  background-color: rgba(250, 245, 255, 1);
+  border-color: rgba(233, 212, 255, 1);
+  margin-right: 0;
+}
+
+.testimonial-header {
+  overflow: auto;
+  margin-bottom: 20px;
+}
+
+.testimonial-avatar {
+  float: left;
+  width: 50px;
+  border-radius: 50%;
+  background-color: #d1d5db;
+  margin-right: 15px;
+  overflow: auto;
+}
+
+.testimonial-avatar img {
+  width: 100%;
+  display: block;
+}
+
+.testimonial-info {
+  float: left;
+  padding-top: 5px;
+}
+
+.testimonial-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #101828;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.testimonial-time {
+  font-size: 13px;
+  color: #6b7280;
+  display: block;
+}
+
+.testimonial-text {
+  font-size: 15px;
+  color: #4a5565;
+  line-height: 1.7;
+  clear: both;
+}
+
+/* stats section */
+.stats {
+  padding: 30px 0;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.stats-grid {
+  overflow: auto;
+}
+
+.stats-container {
+  background-color: rgba(241, 245, 249, 1);
+  overflow: auto;
+  margin: auto;
+  width: 80%;
+  border: 1px solid rgba(226, 232, 240, 1);
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.stat-item1,
+.stat-item2,
+.stat-item3,
+.stat-item4 {
+  float: left;
+  width: 22%;
+  margin-right: 4%;
+}
+
+.stat-item4 {
+  margin-right: 0;
+}
+
+.stat-number {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.stat-label {
+  font-size: 16px;
+  color: #666;
+  display: block;
+}
+
+/* Form Section */
+.form-section {
+  padding: 60px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.form-section .container {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: auto;
+}
+
+.form-section .title h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 15px;
+}
+
+.form-section-desc {
+  font-size: 18px;
+  color: #4a5565;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.signup-form {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+  background-color: #f9fafb;
+  padding: 50px 60px;
+  border-radius: 12px;
+}
+
+.form-group {
+  overflow: auto;
+  margin-bottom: 25px;
+}
+
+.first-name,
+.last-name {
+  float: left;
+  width: 48%;
+}
+
+.first-name {
+  margin-right: 4%;
+}
+
+.email,
+.phone,
+.membership,
+.fitness-goals {
+  margin-bottom: 25px;
+}
+
+.form-section label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #374151;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #374151;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+.fitness-goals textarea {
+  height: 120px;
+  resize: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.form-disclaimer {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+.clearfix {
+  overflow: auto;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  background-color: rgba(16, 24, 40, 1);
+  color: #cbd5e1;
+  padding: 60px 40px;
+}
+
+.footer .fcontainer {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: auto;
+}
+
+.footer-content {
+  overflow: auto;
+  margin-bottom: 40px;
+}
+
+.footer-section,
+.footer-sub-section,
+.footer-last-section {
+  float: left;
+  width: 30%;
+  margin-right: 4%;
+  text-align: left;
+}
+
+.footer-last-section {
+  margin-right: 0;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.footer-section p,
+.footer-sub-section p,
+.footer-last-section p {
+  font-size: 18px;
+  color: rgb(60% 63.14% 68.52%);
+  margin-bottom: 20px;
+  line-height: 29px;
+  font-weight: 400;
+}
+
+.social-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  margin-right: 18px;
+  font-size: 15px;
+}
+
+.footer-section h3,
+.footer-sub-section h3,
+.footer-last-section h3 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.footer-section ul,
+.footer-sub-section ul,
+.footer-last-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li,
+.footer-sub-section ul li,
+.footer-last-section ul li {
+  margin-bottom: 7x;
+  font-size: 18px;
+  color: rgb(60% 63.14% 68.52%);
+  line-height: 29px;
+}
+
+.footer-section ul li a,
+.footer-sub-section ul li a,
+.footer-last-section ul li a {
+  font-size: 18px;
+  color: rgb(60% 63.14% 68.52%);
+  margin-bottom: 10px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.footer-last-section .bold {
+  font-weight: 400;
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1e293b;
+  padding-top: 25px;
+  overflow: auto;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.footer-bottom-left {
+  float: left;
+  color: #94a3b8;
+}
+
+.footer-bottom-right {
+  float: right;
+}
+
+.footer-bottom-right a {
+  color: #94a3b8;
+  text-decoration: none;
+  margin-left: 18px;
+}
